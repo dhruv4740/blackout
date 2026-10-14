@@ -4,6 +4,17 @@ Personal, ad-free OLED black-screen app for a OnePlus 13R. No internet permissio
 
 An accessibility-service cover that blacks out the screen while apps keep running, with biometric unlock, a quick tile, widget and shortcut, an alarm/call yield, an unplug alert and an in-app usage and last-session summary. Overnight use is manual-arm only.
 
+## Why
+
+Some phone features only work while the screen is on. Blackout keeps the screen on but fully black, so they keep working without lighting up the room or showing what is on screen.
+
+- **Bypass charging on OnePlus.** Bypass charging powers the phone straight from the charger instead of the battery, but it needs the screen on. Blackout keeps it running with a black, private screen.
+- **Audio from apps that pause when the screen turns off.** Video and course apps keep playing in your pocket.
+- **Long tasks that stop on screen off.** Big downloads, uploads or navigation voice keep going.
+- **Privacy in public.** The phone stays awake and working, but nobody nearby can read it.
+
+On OLED displays black pixels are switched off, so a black screen uses very little power.
+
 ## Build
 
 ```
